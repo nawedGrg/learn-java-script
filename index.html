@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn JavaScript Interactively</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">JS Learn</h1>
+            <div class="nav-links">
+                <a href="#home" class="nav-link active" data-page="home">Home</a>
+                <a href="#lessons" class="nav-link" data-page="lessons">Lessons</a>
+                <a href="#progress" class="nav-link" data-page="progress">Progress</a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Page -->
+    <section id="home" class="page active">
+        <div class="container">
+            <div class="hero">
+                <h1 class="hero-title">Learn JavaScript Interactively</h1>
+                <p class="hero-subtitle">Master JavaScript fundamentals through hands-on practice and interactive lessons</p>
+                <p class="hero-description">
+                    JavaScript is a powerful programming language that makes websites interactive. 
+                    It's used to create dynamic content, handle user interactions, and build modern web applications. 
+                    Whether you're a complete beginner or looking to refresh your skills, this interactive course 
+                    will guide you through JavaScript fundamentals step by step.
+                </p>
+                <button class="btn btn-primary" id="startLearningBtn">Start Learning</button>
+            </div>
+            
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">📚</div>
+                    <h3>Interactive Lessons</h3>
+                    <p>Learn with clear explanations and examples</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💻</div>
+                    <h3>Code Editor</h3>
+                    <p>Practice coding directly in your browser</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✅</div>
+                    <h3>Practice Exercises</h3>
+                    <p>Test your knowledge with hands-on tasks</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Track Progress</h3>
+                    <p>See your learning journey unfold</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lessons Page -->
+    <section id="lessons" class="page">
+        <div class="container">
+            <h2 class="page-title">JavaScript Lessons</h2>
+            <div class="lessons-grid" id="lessonsGrid">
+                <!-- Lessons will be dynamically generated -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Lesson Detail Page -->
+    <section id="lesson-detail" class="page">
+        <div class="container">
+            <button class="btn btn-secondary back-btn" id="backToLessons">← Back to Lessons</button>
+            <div id="lessonContent">
+                <!-- Lesson content will be dynamically loaded -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Progress Page -->
+    <section id="progress" class="page">
+        <div class="container">
+            <h2 class="page-title">Your Progress</h2>
+            <div class="progress-stats">
+                <div class="stat-card">
+                    <div class="stat-value" id="completedLessons">0</div>
+                    <div class="stat-label">Lessons Completed</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="quizScore">0%</div>
+                    <div class="stat-label">Quiz Score</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="exercisesCompleted">0</div>
+                    <div class="stat-label">Exercises Completed</div>
+                </div>
+            </div>
+            <div class="progress-bar-container">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <p class="progress-text" id="progressText">0% Complete</p>
+            </div>
+            <div class="lessons-progress" id="lessonsProgress">
+                <!-- Progress for each lesson will be shown here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Code Editor Modal -->
+    <div class="modal" id="codeEditorModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="editorTitle">Code Editor</h3>
+                <button class="modal-close" id="closeEditor">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="editor-container">
+                    <textarea id="codeEditor" placeholder="Write your JavaScript code here..."></textarea>
+                </div>
+                <div class="editor-actions">
+                    <button class="btn btn-primary" id="runCodeBtn">Run Code</button>
+                    <button class="btn btn-secondary" id="resetCodeBtn">Reset</button>
+                </div>
+                <div class="output-container">
+                    <h4>Output:</h4>
+                    <div id="codeOutput" class="output"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quiz Modal -->
+    <div class="modal" id="quizModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="quizTitle">Quiz</h3>
+                <button class="modal-close" id="closeQuiz">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="quizContent">
+                    <!-- Quiz content will be dynamically loaded -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
